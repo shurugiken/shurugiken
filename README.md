@@ -2,9 +2,9 @@
 
 ### IT support and security
 
-I'm a U.S. Air Force Security Forces veteran and a former field supervisor in physical security, covering several client sites. I live in Dallas and I'm moving to the Chicago area in early 2027.
+I'm a U.S. Air Force Security Forces veteran and a former field supervisor in physical security, covering several client sites.
 
-**Open to remote help desk, desktop support and entry-level SOC or security analyst roles, and to Chicago-area roles starting February 2027.**
+**Open to remote help desk, desktop support and entry-level SOC or security analyst roles, and to Chicago-area roles.**
 
 ### Certifications
 
